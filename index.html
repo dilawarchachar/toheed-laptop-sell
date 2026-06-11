@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toheed Chachar Laptop Shop - Adilpur</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<h1>💻 Toheed Chachar Laptop Shop</h1>
+<p>Adilpur</p>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Laptops</a>
+<a href="#">Deals</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="cart">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h2>Latest Laptops Collection</h2>
+<p>Premium Laptops at Affordable Prices</p>
+<button>Shop Now</button>
+</div>
+
+</section>
+
+<section class="products">
+
+<h2>Featured Laptops</h2>
+
+<div class="product-container">
+
+<!-- Product 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800" alt="">
+<h3>Apple MacBook Pro M3</h3>
+<p>$1499</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=800" alt="">
+<h3>Dell XPS 15</h3>
+<p>$1299</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800" alt="">
+<h3>HP Spectre x360</h3>
+<p>$1199</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800" alt="">
+<h3>Lenovo ThinkPad X1</h3>
+<p>$999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 5 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593642702744-d377ab507dc8?w=800" alt="">
+<h3>ASUS ZenBook</h3>
+<p>$899</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 6 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=800" alt="">
+<h3>Acer Aspire 7</h3>
+<p>$799</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 7 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504707748692-419802cf939d?w=800" alt="">
+<h3>MSI Gaming Laptop</h3>
+<p>$1399</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 8 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="">
+<h3>Razer Blade 15</h3>
+<p>$1599</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 9 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="">
+<h3>HP Pavilion</h3>
+<p>$699</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 10 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="">
+<h3>Lenovo IdeaPad</h3>
+<p>$649</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 11 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800" alt="">
+<h3>Dell Inspiron</h3>
+<p>$699</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 12 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800" alt="">
+<h3>ASUS ROG</h3>
+<p>$1799</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 13 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484788984921-03950022c9ef?w=800" alt="">
+<h3>MacBook Air M3</h3>
+<p>$1199</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 14 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800" alt="">
+<h3>Samsung Galaxy Book</h3>
+<p>$999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 15 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?w=800" alt="">
+<h3>Huawei MateBook</h3>
+<p>$899</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 16 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=800" alt="">
+<h3>LG Gram</h3>
+<p>$1099</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 17 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800" alt="">
+<h3>Microsoft Surface</h3>
+<p>$1299</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 18 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800" alt="">
+<h3>Acer Nitro 5</h3>
+<p>$899</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 19 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=800" alt="">
+<h3>Victus Gaming Laptop</h3>
+<p>$999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<!-- Product 20 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=800" alt="">
+<h3>Alienware M16</h3>
+<p>$1999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h3>Toheed Chachar Laptop Shop</h3>
+<p>Adilpur, Pakistan</p>
+<p>📞 +92 300 1234567</p>
+<p>📧 toheedlaptops@gmail.com</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
